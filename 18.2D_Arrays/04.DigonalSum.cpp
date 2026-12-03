@@ -3,7 +3,7 @@
 #include<iostream>
 using namespace std;
 
-int diagonalSum(int mat[][4], int n) {
+int diagonalSum(int mat[][4], int n) { // O(n)
     int sum = 0;
 
     for(int i=0; i<n; i++) {
